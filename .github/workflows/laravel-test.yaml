@@ -1,0 +1,15 @@
+name: Laravel test CI
+
+on:
+    push:
+        branches:
+            - main
+    pull_request:
+        branches:
+            - main
+jobs:
+  laravel-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cek kode dulu
+        run: echo "Hello World"
