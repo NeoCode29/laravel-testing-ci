@@ -11,5 +11,5 @@ jobs:
   laravel-test:
     runs-on: ubuntu-latest
     steps:
-      - name: cek kode dulu
-        run: echo "Hello World"
+      - name: Checkout Repository
+        uses : actions/checkout@v4
